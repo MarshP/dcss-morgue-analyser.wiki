@@ -1,6 +1,5 @@
 ## Wiki Structure
 
-
 Everything goes on one page until it gets too big, then I'll split the page to topic pages.
 
 ## Building the Project Docs
