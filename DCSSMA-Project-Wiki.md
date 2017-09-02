@@ -9,9 +9,19 @@ Everything goes on one page until it gets too big, then I'll split the page to t
 ## Standards
 
 * PEP8
-* Every function, module gets a docstring (https://www.python.org/dev/peps/pep-0257/)
+* Every function, module gets a ReST docstring (https://www.python.org/dev/peps/pep-0257/)
 * Every function is covered by at least one unit test
 
 ## Helping
 
 Yes, please. Especially if you can improve my code and give me pointers on how you improved it. Just fix what you want and make a pull request.
+
+## Project To-Do
+
+(Code to-do are listed in the code as `# TODO ...` comments.)
+ 
+1. Unit tests
+2. Docstrings
+3. CL args for where to run
+4. Much later... package
+
